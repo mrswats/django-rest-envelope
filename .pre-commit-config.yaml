@@ -30,7 +30,7 @@ repos:
           - --target-version
           - "4.1"
   - repo: https://github.com/hhatto/autopep8
-    rev: v2.3.2  # select the tag or revision you want, or run `pre-commit autoupdate`
+    rev: v2.4.0
     hooks:
     -   id: autopep8
   - repo: https://github.com/asottile/reorder-python-imports
